@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeseries Database</title>
+</head>
+<body>
+    <div class="fetch-details">
+        <h1>Fetch Record from Particular Date Range</h1>
+        <form action="{{ url_for('form') }}" method="post">
+            <input type="text" name="start_date" placeholder="YYYY-MM-DDTHH:MM:SSZ" required>
+            <input type="text" name="stop_date" placeholder="YYYY-MM-DDTHH:MM:SSZ" required>
+            <button type="submit" class="btn btn-primary">Find Details</button>
+        </form>
+    </div>
+</body>
+</html>
